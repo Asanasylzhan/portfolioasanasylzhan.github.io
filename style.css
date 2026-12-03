@@ -1,0 +1,233 @@
+/* Простые стили сайта «Моё портфолио» */
+
+:root {
+  --bg: #f5f7fa;
+  --text: #1f2a44;
+  --gray: #5e6a82;
+  --accent: #2f80ed;
+  --border: #dde3ee;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+a { color: var(--accent); }
+
+/* Центрирование содержимого */
+.nav,
+.hero,
+.section,
+.footer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Шапка */
+.header {
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.menu a:hover { color: var(--accent); }
+
+/* Главный блок */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 250px;
+  align-items: center;
+  gap: 40px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.hero h1 { margin-bottom: 16px; }
+
+.hero p {
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+.hero-photo img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+/* Анимация: текст плавно появляется при загрузке страницы */
+.hero-text {
+  animation: appear 1s;
+}
+
+@keyframes appear {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Кнопки */
+.button {
+  display: inline-block;
+  padding: 10px 24px;
+  font-family: inherit;
+  font-size: 18px;
+  color: white;
+  background: var(--accent);
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.button:hover { opacity: 0.8; }
+
+/* Секции */
+.section h2 { margin-bottom: 20px; }
+
+/* Общий вид блоков */
+.facts,
+.card,
+.fav-box,
+.form {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* Сетки */
+.about { display: grid; grid-template-columns: 2fr 1fr; gap: 30px; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.favorites { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+
+.about-text p,
+.contact-info p { margin-bottom: 12px; }
+
+.card { text-align: center; }
+.icon { display: block; font-size: 40px; }
+.card p { font-size: 16px; color: var(--gray); }
+.fav-box h3 { margin-bottom: 8px; }
+
+/* Форма */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form input,
+.form textarea {
+  font-family: inherit;
+  font-size: 17px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.form .button { align-self: flex-start; }
+
+/* Подвал */
+.footer {
+  text-align: center;
+  color: var(--gray);
+  font-size: 15px;
+}
+
+/* ---------- Галерея ---------- */
+.gallery-intro {
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery figure {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;                 /* скрывает увеличенное фото за рамкой */
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  /* АНИМАЦИЯ: фото плавно увеличивается при наведении */
+  transition: transform 0.4s;
+}
+
+.gallery figure:hover img { transform: scale(1.08); }
+
+.gallery figcaption {
+  padding: 12px 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Адаптивность */
+@media (max-width: 850px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  .favorites { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .nav { flex-direction: column; gap: 8px; }
+  .menu { flex-wrap: wrap; justify-content: center; }
+
+  .hero,
+  .about,
+  .contact,
+  .cards { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: 1fr; }
+
+  .hero { text-align: center; }
+  .hero-photo { order: -1; width: 200px; margin: 0 auto; }
+}
+
+/* Фото круглое, а не овальное */
+.hero-photo img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 30%;
+}

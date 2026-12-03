@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Моё портфолио — Асылжан</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== ШАПКА С МЕНЮ ===== -->
+  <header class="header">
+    <nav class="nav">
+      <!-- Имя -->
+      <a class="logo" href="#home">Асылжан</a>
+      <ul class="menu">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#hobbies">Увлечения</a></li>
+        <li><a href="#favorites">Любимое</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== ГЛАВНЫЙ БЛОК ===== -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Привет! Я Асылжан</h1>
+        <p>Это моё личное портфолио. Здесь я рассказываю о себе, своих увлечениях и о том, что мне нравится.</p>
+        <a class="button" href="#about">Узнать обо мне</a>
+      </div>
+      <figure class="hero-photo">
+        <img src="avatar.jpeg" alt="Моё фото">
+      </figure>
+    </section>
+
+    <!-- ===== ОБО МНЕ ===== -->
+    <section class="section" id="about">
+      <h2>Обо мне</h2>
+      <div class="about">
+        <div class="about-text">
+          <!-- ИЗМЕНИТЕ: расскажите о себе своими словами -->
+          <p>Меня зовут Асылжан. Родом из села Сарыозек, на данный момент учусь в Талдыкоргане, в университете имени Ильяса Жансугурова: доброжелательный и спокойный, люблю в свободное время играть с друзьями в бильярд и смотреть фильмы. </p>
+          <p>Учусь на специальности IT, планы на будущее стать фронтенд-разработчиком и выучить английский язык.</p>
+        </div>
+        <!-- ИЗМЕНИТЕ: ваши данные -->
+        <ul class="facts">
+          <li><b>Город:</b> Талдыкорган</li>
+          <li><b>Возраст:</b> 18 лет</li>
+          <li><b>Языки:</b> русский, казахский</li>
+          <li><b>Мечта:</b> посетить Швейцарию и США</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== УВЛЕЧЕНИЯ ===== -->
+    <section class="section" id="hobbies">
+      <h2>Мои увлечения</h2>
+      <div class="cards">
+        <!-- ИЗМЕНИТЕ: эмодзи, название и описание. Чтобы добавить карточку, скопируйте блок <article> -->
+        <article class="card">
+          <span class="icon">🎧</span>
+          <h3>Музыка</h3>
+          <p>Слушаю разную музыку, но больше всего люблю поп-музыку и рэп</p>
+        </article>
+        <article class="card">
+          <span class="icon">⚽</span>
+          <h3>Спорт</h3>
+          <p>Раньше больше всего любил играть в футбол, но с возрастом забросил. Сейчас просто тренируюсь, и стараюсь держать себя в форме.</p>
+        </article>
+        <article class="card">
+          <span class="icon">📚</span>
+          <h3>Книги</h3>
+          <p>Я особо не читаю книги, но недавно мне брат дал книгу под названием "Адамзаттың асыл тәжі" - эта книга про жизнь пророка Мухаммеда, сейчас её читаю.</p>
+        </article>
+        <article class="card">
+          <span class="icon">✈️</span>
+          <h3>Путешествия</h3>
+          <p>Побывал в таких местах, как Чарынский каньон, Тургень и Медеу. За границей еще не бывал, но обязательно посещу и другие страны.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== ЛЮБИМОЕ ===== -->
+    <section class="section" id="favorites">
+      <h2>Моё любимое</h2>
+      <div class="favorites">
+        <!-- ИЗМЕНИТЕ: списки любимых вещей -->
+        <div class="fav-box">
+          <h3>Фильмы</h3>
+          <ul>
+            <li>Джанго-освобожденный</li>
+            <li>Интерстеллар</li>
+            <li>Список Шиндлера</li>
+          </ul>
+        </div>
+        <div class="fav-box">
+          <h3>Музыканты</h3>
+          <ul>
+            <li>Michael Jackson</li>
+            <li>Tame Impala</li>
+            <li>Lana Del Ray</li>
+          </ul>
+        </div>
+        <div class="fav-box">
+          <h3>Еда</h3>
+          <ul>
+            <li>Манты</li>
+            <li>Бешбармак</li>
+            <li>Лагман</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ГАЛЕРЕЯ ===== -->
+    <section class="section" id="gallery">
+      <h2>Галерея</h2>
+      <p class="gallery-intro">Места, в которых я побывал.</p>
+      <div class="gallery">
+        <figure>
+          <img src="charyn.jpg" alt="Я в Чарынском каньоне" loading="lazy">
+          <figcaption>Чарынский каньон</figcaption>
+        </figure>
+        <figure>
+          <img src="medeu.jpg" alt="Я на Медеу" loading="lazy">
+          <figcaption>Медеу</figcaption>
+        </figure>
+        <figure>
+          <img src="turgen.jpg" alt="Я у Тургеньского водопада" loading="lazy">
+          <figcaption>Тургеньский водопад</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ И ФОРМА ===== -->
+    <section class="section" id="contact">
+      <h2>Контакты</h2>
+      <div class="contact">
+        <div class="contact-info">
+          <p>Хотите познакомиться или что-то спросить? Напишите мне!</p>
+          <ul>
+            <li><b>Почта:</b> <a href="mailto:aat377723@gmail.com">aat377723@gmail.com</a></li>
+            <li><b>Telegram:</b> <a href="https://t.me/asanasylzhan">@asanasylzhan</a></li>
+            <li><b>Instagram:</b> <a href="https://instagram.com/_asanasylzhan">@_asanasylzhan</a></li>
+          </ul>
+        </div>
+
+        <!-- Форма обратной связи. -->
+        <form class="form" action="mailto:aat377723@gmail.com" method="post" enctype="text/plain">
+          <label for="name">Ваше имя</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Электронная почта</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="button" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Асылжан. Мой первый сайт на HTML5 и CSS3.</p>
+  </footer>
+
+</body>
+</html>
